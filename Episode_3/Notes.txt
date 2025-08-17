@@ -1,0 +1,68 @@
+1. How do we define scripts in package.json?
+👉 Inside package.json we can add scripts for easier commands:
+    "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html",
+    "test": "jest"
+    }
+Now we run using:
+- npm start → runs the project
+- npm run build → builds the project
+
+NOTE : For debugging if elements are not rendered properly we can write html like this:
+        <h1>NOT rendered </h1>
+     - This is useful for debugging.
+
+3. What is JSX?
+👉 JSX stands for JavaScript XML.
+- JavaScript syntax extension.
+- Used to write React Elements.
+- HTML-like syntax inside JS.
+- Easier to write React elements.
+- In JSX, we can write JavaScript inside { }.
+
+4. How does JSX work internally?
+👉 JSX is not understood by browsers directly.
+- It is transpiled by Babel into React.createElement.
+- Then it becomes a React Element (JS object).
+- Finally, it gets converted into a real HTML element and displayed in the browser.
+
+5. What is the workflow of JSX rendering?
+👉 JSX → React.createElement → React Element (JS Object) → HTML Element (rendered in Browser)
+
+6. What are Components in React?
+👉 Components are building blocks of a React application. They make UI reusable and easy to manage.
+There are 2 types of Components:
+- Class-based Components
+- Functional Components
+
+NOTE: Class Component (Old way)
+- Uses class and render() method.
+- Rarely asked in modern interviews, but good to know.
+
+7. What are Functional Components?
+👉 Functional Components are just normal JavaScript functions that return JSX.
+- Always start with a capital letter.
+- Example:
+    const Heading = () => {
+    return <h1>Functional Component</h1>;
+    };
+
+8. How do we render a Component?
+👉 We render a component by using it inside ReactDOM.render().
+- Example:
+    root.render(<Heading />);
+
+9. What is Component Composition?
+👉 Component Composition means combining smaller components to build bigger components.
+- Like nested components.
+- Benefits: Reusability, Clean Code, Easy to manage.
+
+10. How many ways can we use a Component in JSX?
+👉 3 ways:
+    1. <Title />
+    2. <Title></Title>
+    3. {Title()}
+
+
+
